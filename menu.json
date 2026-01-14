@@ -1,0 +1,122 @@
+[
+  {
+    "name": "สเต็กเนื้อวากิวริบอาย / Wagyu Ribeye Steak A5",
+    "price": 2450,
+    "category": "อาหาร/Food",
+    "image_url": "https://happygrocers.co/cdn/shop/files/MarbledWagyuRibEyeSteak.jpg?v=1689857292&width=480"
+  },
+  {
+    "name": "ล็อบสเตอร์ย่างเนยกระเทียม / Grilled Atlantic Lobster Tail",
+    "price": 1850,
+    "category": "อาหาร/Food",
+    "image_url": "https://api2.krua.co/wp-content/uploads/2020/06/SlideBanne_RI0098_1140x507.jpg"
+  },
+  {
+    "name": "ขาแกะตุ๋นไวน์แดง / Slow-Cooked Lamb Shank",
+    "price": 890,
+    "category": "อาหาร/Food",
+    "image_url": "https://www.pholfoodmafia.com/wp-content/uploads/2022/09/4Truffle-Fettuccine-and-Mushrooms.jpg"
+  },
+  {
+    "name": "พาสต้าทรัฟเฟิลครีมซอส / Black Truffle Fettuccine",
+    "price": 550,
+    "category": "อาหาร/Food",
+    "image_url": "https://www.pholfoodmafia.com/wp-content/uploads/2022/09/4Truffle-Fettuccine-and-Mushrooms.jpg"
+  },
+  {
+    "name": "ตับห่านย่างซอสเบอร์รี่ / Seared Foie Gras with Berry Compote",
+    "price": 1200,
+    "category": "อาหาร/Food",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTru8Oc30lCrnTdicvDiJ9l34gtx9xmMN4kyg&s"
+  },
+  {
+    "name": "หอยเชลล์ฮอกไกโดอบเนย / Pan-Seared Hokkaido Scallops",
+    "price": 750,
+    "category": "อาหาร/Food",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuevwIGHmbOzm-FOEg7V68YVXXXnQ2goatlA&s"
+  },
+  {
+    "name": "ซี่โครงหมูคุโรบูตะย่างซอสบาร์บีคิว / BBQ Kurobuta Pork Ribs",
+    "price": 680,
+    "category": "อาหาร/Food",
+    "image_url": "https://www.pim.in.th/images/all-side-dish-pork/barbecue-pork-ribs/barbecue-pork-ribs-08.JPG"
+  },
+  {
+    "name": "แซลมอนนอร์เวย์ย่างหนังกรอบ / Crispy Skin Norwegian Salmon",
+    "price": 490,
+    "category": "อาหาร/Food",
+    "image_url": "https://image.bangkokbiznews.com/uploads/images/md/2023/04/3USkp5Orha9TmE1jTFmo.webp?x-image-process=style/LG"
+  },
+  {
+    "name": "รีซอตโต้เห็ดพอร์ชินี / Wild Mushroom Porcini Risotto",
+    "price": 420,
+    "category": "อาหาร/Food",
+    "image_url": "https://api2.krua.co/wp-content/uploads/2020/06/SEOForm_RIO505_1200x630.jpg"
+  },
+  {
+    "name": "สลัดกุ้งลายเสืออะโวคาโด / Tiger Prawn & Avocado Salad",
+    "price": 380,
+    "category": "อาหาร/Food",
+    "image_url": "https://th.pelmeni-club.com/upload/iblock/945/aopq6d6ml0i7fv3qgihf2ax0szw5eeiq.jpg"
+  },
+  {
+    "name": "ซุปหัวหอมสไตล์ฝรั่งเศส / French Onion Soup",
+    "price": 320,
+    "category": "อาหาร/Food",
+    "image_url": "https://img.kapook.com/u/surauch/movie2/onion-soup.jpg"
+  },
+  {
+    "name": "เป็ดอบซอสส้ม / Duck à l'Orange",
+    "price": 720,
+    "category": "อาหาร/Food",
+    "image_url": "https://www.cpbrandsite.com/contents/images/b288mgcbdzq6wflzmsrovakrujrzmjncyntheyov.png"
+  },
+  {
+    "name": "พิซซ่าทรัฟเฟิลมาสคาร์โปเน่ / Truffle & Mascarpone Pizza",
+    "price": 690,
+    "category": "พิซซ่า/Pizza",
+    "image_url": "https://www.thebetter.co.th/upload/images/2023/10/S__3028040_0.jpg"
+  },
+  {
+    "name": "ปูอลาสก้านึ่งนมสด / Steamed Alaskan King Crab",
+    "price": 2800,
+    "category": "อาหาร/Food",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfq9KyX2VHUVWYttXP4R_CH_qguuJfQJZN4w&s"
+  },
+  {
+    "name": "สเต็กแกะย่างมินต์ซอส / Grilled Lamb Chops with Mint",
+    "price": 1150,
+    "category": "อาหาร/Food",
+    "image_url": "https://i.ytimg.com/vi/zTDiVdPbtCA/maxresdefault.jpg"
+  },
+  {
+    "name": "พิซซ่าพรีเมียมซีฟู้ด / Premium Seafood Pizza",
+    "price": 520,
+    "category": "พิซซ่า/Pizza",
+    "image_url": "https://i.ytimg.com/vi/3OSHJmmmqoQ/maxresdefault.jpg"
+  },
+  {
+    "name": "ทูน่าทาร์ทาร์ซอสพอนซุ / Yellowfin Tuna Tartare",
+    "price": 480,
+    "category": "อาหาร/Food",
+    "image_url": "https://api2.krua.co/wp-content/uploads/2020/06/SlideBanner_RI0271_1140x507.jpg"
+  },
+  {
+    "name": "ปลากะพงอบเกลือสมุนไพร / Herb-Crusted Sea Bass",
+    "price": 650,
+    "category": "อาหาร/Food",
+    "image_url": "https://media3.bosch-home.com/Images/600x/MCIM02091727_TH_CB_31-Salted-Baked-Fish.jpg"
+  },
+  {
+    "name": "สเต็กเนื้อเทนเดอร์ลอยน์ / Prime Tenderloin Fillet",
+    "price": 1450,
+    "category": "อาหาร/Food",
+    "image_url": "https://www.unileverfoodsolutions.co.th/dam/global-ufs/mcos/SEA/calcmenu/recipes/TH-recipes/red-meats-&-red-meat-dishes/soy-garlic-beef-tenderloin-steak-with-quinoa-salad/main-header.jpg"
+  },
+  {
+    "name": "ซุปครีมเห็ดทรัฟเฟิล / Creamy Truffle Mushroom Soup",
+    "price": 350,
+    "category": "อาหาร/Food",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk7xFVwOtVWgZsOPDBqgOPRtsFa85sgRIVfg&s"
+  }
+]
