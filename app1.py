@@ -65,7 +65,7 @@ CATEGORIES = ["อาหาร/Food", "เครื่องดื่ม/Drink",
 
 # --- 2. Sidebar & Authentication Logic ---
 with st.sidebar:
-    if img_b64: st.image("MWTlogo.jpg", width=150)
+    if img_b64: st.image("MWTLogo.jpg", width=150)
     
     
     
